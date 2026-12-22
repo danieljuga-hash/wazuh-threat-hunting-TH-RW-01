@@ -106,3 +106,5 @@ Layanan **belum layak dipulihkan (`NO-GO`)** berdasarkan tiga bukti utama:
 2. Rotasi kredensial akun `svc_archive` dan batasi izin akses hanya sesuai tiket `CRQ-LIVE-08`.
 3. Lakukan validasi integritas penuh pada `RP-LIVE-B` di lingkungan terisolasi sebelum menentukan *restore point* yang aman.
 4. Perbaiki cakupan sensor pada `client-03` agar seluruh proses dan koneksi jaringan tercatat penuh di Wazuh.
+
+[Lihat data mentah hasil ekspor Wazuh (CSV)](./opensearch_export_2026-12-22.csv)
